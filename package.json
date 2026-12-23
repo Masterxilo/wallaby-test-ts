@@ -10,7 +10,7 @@
     "build": "tsc"
   },
   "author": "",
-  "license": "ISC",
+  "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "@stryker-mutator/core": "4.6.0",
     "@stryker-mutator/jest-runner": "4.6.0",
